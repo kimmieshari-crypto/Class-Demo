@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="Class Demo/FormMain1.csproj" />
+  <Project Path="Population/Population.csproj" Id="59ff53a3-0b7a-4016-a51c-78ba73dc02a4" />
+</Solution>
